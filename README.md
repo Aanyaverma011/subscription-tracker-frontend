@@ -1,16 +1,68 @@
-# React + Vite
+# Subscription Tracker Dashboard - Frontend
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A responsive Subscription Management Dashboard built with React and Tailwind CSS.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+* View all subscriptions
+* Add new subscriptions
+* Edit existing subscriptions
+* Delete subscriptions
+* Search subscriptions by email or plan
+* Filter subscriptions by status
+* Sort subscriptions by monthly cost
+* Dashboard statistics cards
+* Revenue tracking
+* Subscription analytics chart
+* CSV export
+* Responsive UI
+* Toast notifications
 
-## React Compiler
+## Tech Stack
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+* React.js
+* Vite
+* Tailwind CSS
+* Axios
+* Recharts
+* React Icons
+* React Toastify
 
-## Expanding the ESLint configuration
+## Project Structure
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+src/
+├── api/
+├── components/
+├── pages/
+├── utils/
+└── App.jsx
+
+## Installation
+
+Clone the repository:
+
+git clone <frontend-repository-url>
+
+Install dependencies:
+
+npm install
+
+Create .env file:
+
+VITE_API_URL=http://localhost:8000/api/subscriptions
+
+Start development server:
+
+npm run dev
+
+Build for production:
+
+npm run build
+
+## Screenshots
+
+Add screenshots here after uploading them.
+
+## Author
+
+Aanya Verma
